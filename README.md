@@ -33,9 +33,12 @@ API runs on `http://localhost:5000` by default.
 
 | Script | Description |
 |--------|-------------|
+| `npm run build` | Check the API entrypoint syntax (no compilation is required) |
 | `npm run dev` | Start API with nodemon |
 | `npm start` | Start API |
 | `npm run seed` | Seed admin user + catalog |
+
+For Render, use `npm run build` as the build command and `npm start` as the start command.
 
 ## Main routes
 
